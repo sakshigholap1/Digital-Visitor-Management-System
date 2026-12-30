@@ -1,4 +1,4 @@
-1. Definition of Ready (DoR)
+# Definition of Ready (DoR)
 -Visitor registration requirements are clear.
 -Acceptance criteria are defined.
 -Stakeholders (Visitor, Receptionist, Admin) are identified.
